@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JEMANUEL Group</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>JEMANUEL Group</h1>
+        <nav>
+            <a href="#services">Nos Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Expert en Peinture & Rénovation</h2>
+        <p>Votre partenaire pour vos projets de décoration intérieure, peinture artistique et conception de plans 2D/3D.</p>
+    </section>
+
+    <section id="services">
+        <h2>Nos Services</h2>
+        <ul>
+            <li>Peinture bâtiment intérieure et extérieure</li>
+            <li>Travaux d’enduit</li>
+            <li>Décoration intérieure</li>
+            <li>Calligraphie murale</li>
+            <li>Peinture artistique</li>
+            <li>Conception de plans 2D et 3D</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email : <a href="mailto:jdakoury@gmail.com">jdakoury@gmail.com</a></p>
+        <p>Téléphone : <a href="tel:+33759303060">07 59 30 30 60</a></p>
+    </section>
+
+    <footer>
+        <p>© 2025 JEMANUEL Group. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
